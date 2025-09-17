@@ -13,7 +13,7 @@ doi = {10.7910/DVN/N8XJME},
 url = {https://doi.org/10.7910/DVN/N8XJME}
 }
 
-what did i do?!?
+# what did i do?!?
 1. eda(exploratory data anaylsis)
 2. data to big so created a sample based on user_id and sorted them according to the timestamp
 3. feautre eng: timestamp, delta conversion
